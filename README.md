@@ -1,5 +1,5 @@
 # More-pshell-stuff
-PowerShell tools from my service-desk and sysadmin days. The centerpiece is `sdtools.ps1`, a service-desk AD toolkit; the rest is a small helpers file, an Exchange Online connect script, and an archive of vendored tools kept for reference.
+PowerShell tools from my sysadmin days. The centerpiece is `sdtools.ps1`, a service-desk AD toolkit; the rest is a small helpers file, an Exchange Online connect script, and an archive of vendored tools kept for reference.
 
 ## sdtools.ps1
 
